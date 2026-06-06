@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./providers/google_calendar/src"
+    ]
+}

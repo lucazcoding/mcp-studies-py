@@ -1,0 +1,2 @@
+# Introduction 
+O projeto Suggsted Product é uma plataforma de compras orientada por IA que acompanha o usuário em toda sua jornada de compra. O sistema combina chat inteligente, descoberta dinâmica de produtos, monitoramento contínuo de preços, notificações automáticas e monetização via afiliados. O MVP é centrado na experiência do consumidor e na observação ativa do mercado, não em um catálogo fixo de produtos.

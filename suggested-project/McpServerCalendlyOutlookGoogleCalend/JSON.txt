@@ -1,0 +1,46 @@
+5) Como você vai chamar no cliente MCP
+
+Agora, para agendar algo:
+
+json
+{
+  "name": "scheduling_create_event",
+  "arguments": {
+    "provider_type": "google_calendar",
+    "client_id": "seu_client_id_google",
+    "client_secret": "seu_client_secret_google",
+    "refresh_token": "seu_refresh_token_google",
+    "subject": "Reunião de alinhamento",
+    "start_datetime": "2026-03-04T10:00:00",
+    "end_datetime": "2026-03-04T11:00:00"
+  }
+}
+
+ou para Outlook:
+
+json
+{
+  "name": "scheduling_create_event",
+  "arguments": {
+    "provider_type": "outlook",
+    "client_id": "seu_client_id_outlook",
+    "client_secret": "seu_client_secret_outlook",
+    "refresh_token": "seu_refresh_token_outlook",
+    "subject": "Evento Outlook",
+    "start_datetime": "2026-03-04T14:00:00",
+    "end_datetime": "2026-03-04T15:00:00"
+  }
+}
+
+ou para Calendly:
+
+json
+{
+  "name": "scheduling_create_event",
+  "arguments": {
+    "provider_type": "calendly",
+    "api_key": "seu_api_key_calendly",
+    "event_type_uri": "https://api.calendly.com/event_types/...",
+    "max_event_count": 1
+  }
+}

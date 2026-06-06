@@ -1,0 +1,12 @@
+venv
+instalar as blibiotecas necessárias requirements
+criação dos 3 bancos pelo init_database.py
+colocar as keys da api
+
+executar server.py python -m mcp_server.server
+
+executar agent_mcp_client.py
+
+existe 2 agentes o normal pela doc do mcp agent_mcp_client e do LANGCHAIN_AGENT.py
+
+NELES 2 pode inserir usuarios listar usuarios do seu banco de dados etc.

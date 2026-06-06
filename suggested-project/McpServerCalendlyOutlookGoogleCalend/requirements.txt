@@ -1,0 +1,11 @@
+mcp[cli]
+fastmcp
+python-dotenv
+pydantic-settings
+sqlalchemy
+mysql-connector-python
+loguru
+universal_mcp
+requests 
+urllib3 
+charset-normalizer
